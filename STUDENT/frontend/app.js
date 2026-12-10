@@ -43,7 +43,7 @@ function tipusokBetoltese(selectId) {
 // ── Fagylalt kártya ───────────────────────────────────────────────────────────
 
 function fagyiKartyaKeszites(fagyi) {
-
+    
 }
 
 // ── Fagylaltok lekérdezése ────────────────────────────────────────────────────
