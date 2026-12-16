@@ -1,0 +1,17 @@
+@baseUrl = http://localhost:4000/api/gombak
+
+### Összes gomba
+GET {{baseUrl}}
+
+### Új gomba (friss adatbázis esetén id=11)
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "nev": "Süngomba",
+  "ar": 5400,
+  "leiras": "Fehér, tüskés felületű termék."
+}
+
+### A POST által visszaadott id-val próbáld ki
+DELETE {{baseUrl}}/11

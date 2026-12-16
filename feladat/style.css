@@ -1,0 +1,38 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+.hos-szekcio {
+    overflow: hidden;
+}
+
+.hos-hatter {
+    position: absolute;
+    inset: 0;
+    background-image: url("kepek/gombak.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+ 
+}
+
+.hos-reteg {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.hos-tartalom {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.szekcio-eltolas {
+    scroll-margin-top: 50px;
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "Gombabolt.API.Controllers.GombaController",
+    "Method": "Get",
+    "RelativePath": "api/gombak",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Gombabolt.API.Controllers.GombaController",
+    "Method": "Post",
+    "RelativePath": "api/gombak",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ujGomba",
+        "Type": "Gombabolt.API.Models.UjGomba",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Gombabolt.API.Controllers.GombaController",
+    "Method": "Delete",
+    "RelativePath": "api/gombak/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Gombabolt.API.Controllers.GombaController",
+    "Method": "GetById",
+    "RelativePath": "api/gombak/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Gombabolt.API.Controllers.GombaController",
+    "Method": "Update",
+    "RelativePath": "api/gombak/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "gomba",
+        "Type": "Gombabolt.API.Models.Gomba",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="hu">
+
+<!-- ═══════════════════════════════════════════════════════════════
+     HEAD
+═══════════════════════════════════════════════════════════════ -->
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Erdei Kincsek Gombabolt</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <!-- ── NAVIGÁCIÓ ──────────────────────────────────────────────────────── -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html#fooldal">Erdei Kincsek Gombabolt</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#foMenu"
+                    aria-controls="foMenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="foMenu">
+                    <div class="navbar-nav ms-auto">
+                        <a class="nav-link" href="index.html#fooldal">Főoldal</a>
+                        <a class="nav-link" href="index.html#lekerdezes">Lekérdezés</a>
+                        <a class="nav-link" href="uj.html">Új tétel</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ── NAVIGÁCIÓ ──────────────────────────────────────────────────────── -->
+
+
+
+        <section class="min-vh-100 pt-5">
+            <div class="container mt-4">
+
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold">Új tétel hozzáadása</h2>
+                    <p class="text-muted">Add meg az új termék adatait</p>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-8 col-lg-5">
+
+                        <form id="ujTermekForm" class="bg-white p-4 rounded shadow-sm">
+                            <div class="mb-3">
+                                <label for="nevInput" class="form-label">Termék neve</label>
+                                <input type="text" class="form-control" id="nevInput" placeholder="pl. Süngomba"
+                                    required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="arInput" class="form-label">Ár (Ft/kg)</label>
+                                <input type="number" class="form-control" id="arInput" placeholder="pl. 5400" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="leirasInput" class="form-label">Leírás</label>
+                                <textarea class="form-control" id="leirasInput" rows="3"
+                                    placeholder="Rövid leírás a termékről..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-info text-white w-100">Mentés</button>
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ── FOOTER ─────────────────────────────────────────────────────────── -->
+        <footer class="bg-white border-top py-3">
+            <div class="container text-center">
+                <small class="text-muted">
+                    © 2026 Erdei Kincsek Gombabolt
+                </small>
+            </div>
+        </footer>
+
+
+
+        <!-- ── SCRIPTEK ───────────────────────────────────────────────────────── -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="script.js" defer></script>
+
+</body>
+
+</html>
+<!-- ── FOOTER ─────────────────────────────────────────────────────────── -->
+
+
+
+
+<!-- ── SCRIPTEK ───────────────────────────────────────────────────────── -->
